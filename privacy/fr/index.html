@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KVM, confidentialité</title>
+<style>
+  :root { --bg:#fbfbfc; --fg:#17181c; --dim:#5d6270; --line:#e6e7eb; --accent:#4f66e3; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0e0f12; --fg:#ececf0; --dim:#9a9fad; --line:#24262d; --accent:#8b9cff; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif; -webkit-font-smoothing:antialiased; }
+  main { max-width:680px; margin:0 auto; padding:56px 16px 80px; }
+  h1 { font-size:32px; letter-spacing:-0.02em; margin:0 0 6px; }
+  h2 { font-size:18px; margin:36px 0 8px; }
+  p, li { color:var(--fg); }
+  .meta { color:var(--dim); font-size:14px; margin:0 0 32px; }
+  ul { padding-left:20px; }
+  a { color:var(--accent); }
+  hr { border:0; border-top:1px solid var(--line); margin:40px 0 20px; }
+  footer { color:var(--dim); font-size:14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>KVM, politique de confidentialité</h1>
+  <p class="meta">S'applique à KVM pour iPhone, iPad et Mac. Mise à jour le 6 novembre 2026. <a href="../">English</a></p>
+
+  <p>KVM permet de piloter un ordinateur à travers un boîtier KVM (par exemple un NanoKVM) qui vous appartient. Le développeur ne fait tourner aucun serveur pour KVM, ne collecte aucune statistique, n'affiche aucune publicité et ne vous suit pas.</p>
+
+  <h2>Votre boîtier KVM</h2>
+  <p>La vidéo, le clavier et la souris passent directement entre votre iPhone, iPad ou Mac et votre boîtier KVM. Ils ne passent jamais par le développeur.</p>
+
+  <h2>Gardé sur vos appareils</h2>
+  <ul>
+    <li><strong>Adresse et nom d'utilisateur du KVM, réglages et disposition des boutons :</strong> gardés dans l'app et synchronisés entre vos propres appareils par votre compte iCloud.</li>
+    <li><strong>Mot de passe du KVM :</strong> gardé dans votre trousseau. Si le partage reste activé, le trousseau iCloud le synchronise sur vos autres appareils, chiffré de bout en bout par Apple.</li>
+    <li><strong>Mot de passe du Mac (facultatif, pour Déverrouiller) :</strong> gardé seulement dans le trousseau de l'appareil où vous le saisissez, lisible seulement après Face ID ou votre code. Il n'est jamais synchronisé ni écrit au journal de l'app.</li>
+    <li><strong>Journal de l'app :</strong> gardé sur votre appareil. Il ne le quitte que si vous choisissez de le partager.</li>
+  </ul>
+
+  <h2>Demandes de fonctions</h2>
+  <p>Si vous publiez une demande, un commentaire, un vote ou un signalement sur le tableau des demandes, ce contenu est gardé dans l'iCloud d'Apple (base publique CloudKit), avec le pseudonyme que vous choisissez et un identifiant anonyme qu'iCloud attribue à votre compte pour cette app. Les autres utilisateurs de KVM peuvent lire les demandes, les commentaires et les pseudonymes. Seul le développeur peut lire les signalements et retirer un contenu. Vous pouvez supprimer vos commentaires et retirer votre pseudonyme de vos demandes.</p>
+
+  <h2>Accès à distance</h2>
+  <p>L'accès à distance passe par Tailscale, intégré à l'app iPhone et iPad (l'app Mac fonctionne sur le réseau de la maison). Quand vous l'activez et vous connectez, votre appareil contacte les serveurs de coordination de Tailscale pour joindre votre KVM. Le trafic est chiffré de bout en bout. La <a href="https://tailscale.com/privacy-policy">politique de confidentialité</a> de Tailscale s'applique à ce service.</p>
+
+  <h2>Assistant IA (facultatif)</h2>
+  <p>Les fonctions IA (écrire et modifier des scripts et des apps pour le NanoKVM, vérifier le code d'une app, et « Demander à l'IA », qui regarde l'écran de l'ordinateur et agit dessus à travers votre KVM) utilisent un fournisseur d'IA que vous choisissez, avec votre propre clé d'API. Elles restent éteintes tant que vous n'ajoutez pas de fournisseur.</p>
+  <p>Fournisseurs proposés dans l'app : Anthropic (Claude), OpenAI (ChatGPT), Google (Gemini), xAI (Grok), DeepSeek, Mistral AI, Alibaba Cloud (Qwen), Moonshot AI (Kimi), Perplexity, Groq, OpenRouter, tout serveur compatible OpenAI que vous indiquez vous même, et les modèles locaux (Ollama, LM Studio).</p>
+  <ul>
+    <li><strong>Ce qui est envoyé :</strong> des captures de l'écran de l'ordinateur piloté quand vous demandez à l'IA de le regarder ou d'agir dessus, le texte que vous tapez dans les champs de l'IA, et le code des scripts et des apps du NanoKVM que vous faites écrire, modifier ou vérifier.</li>
+    <li><strong>Où ça va :</strong> directement de votre iPhone, iPad ou Mac au fournisseur choisi, jamais par le développeur. Avant le premier envoi vers un fournisseur, l'app montre ce qui sera envoyé et demande votre accord. La politique de confidentialité de ce fournisseur s'applique aux données qu'il reçoit.</li>
+    <li><strong>Modèles locaux :</strong> avec un modèle qui tourne sur votre propre réseau (Ollama, LM Studio), rien ne quitte votre réseau et aucun accord n'est demandé.</li>
+    <li><strong>Vos clés d'API :</strong> gardées dans votre trousseau et synchronisées sur vos autres appareils par le trousseau iCloud, chiffrées de bout en bout par Apple. Elles ne sont jamais écrites au journal de l'app. Vos choix de fournisseur et de modèle se synchronisent entre vos appareils par votre compte iCloud.</li>
+    <li><strong>Le mot de passe de votre Mac :</strong> jamais envoyé à l'IA. Quand l'IA demande à déverrouiller le Mac, l'app demande Face ID et tape elle même le mot de passe à travers le KVM.</li>
+    <li><strong>Sur votre appareil :</strong> les copies de vos scripts et de vos apps, les rapports de vérification enregistrés et un décompte des requêtes et des jetons de l'IA restent dans l'app, sur l'appareil.</li>
+  </ul>
+
+  <h2>Outils du NanoKVM</h2>
+  <p>Les scripts, les apps et les réglages que vous envoyez à votre NanoKVM vont directement au boîtier. La liste des apps disponibles, leur code source et le guide des apps du NanoKVM sont téléchargés depuis GitHub (dépôts publics) ; la <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">déclaration de confidentialité</a> de GitHub s'applique à ces requêtes. Les fonctions IA intégrées au NanoKVM lui même (MCP, Memory Fabric, Screen Timelapse) tournent sur votre NanoKVM, avec les réglages que vous y choisissez.</p>
+
+  <h2>Achats</h2>
+  <p>L'essai gratuit et KVM Pro sont gérés par Apple, sur l'App Store. Le développeur ne reçoit aucune donnée de paiement.</p>
+
+  <h2>Contact</h2>
+  <p>Questions sur la confidentialité : <a href="mailto:723125@gmail.com">723125@gmail.com</a>.</p>
+
+  <hr>
+  <footer>Emmanuel Grand · <a href="../../support/">Assistance KVM</a></footer>
+</main>
+</body>
+</html>
