@@ -23,7 +23,7 @@
 <body>
 <main>
   <h1>KVM Privacy Policy</h1>
-  <p class="meta">Applies to KVM for iPhone, iPad and Mac. Last updated October 22, 2026.</p>
+  <p class="meta">Applies to KVM for iPhone, iPad and Mac. Last updated November 6, 2026. <a href="fr/">Français</a></p>
 
   <p>KVM lets you control a computer through a KVM device (such as a NanoKVM) that you own. The developer does not run any server for KVM, does not collect analytics, shows no ads and does not track you.</p>
 
@@ -42,7 +42,22 @@
   <p>If you post a request, a comment, a vote or a report on the Feature board, that content is stored in Apple's iCloud (CloudKit public database), with the nickname you choose and an anonymous identifier that iCloud assigns to your account for this app. Other KVM users can read requests, comments and nicknames. Only the developer can read reports, and can remove content. You can delete your own comments, and remove your nickname from your requests.</p>
 
   <h2>Remote access</h2>
-  <p>Remote access uses Tailscale, built into the app. When you turn it on and sign in, your device connects to Tailscale's coordination servers to reach your KVM. Traffic is end-to-end encrypted. Tailscale's own <a href="https://tailscale.com/privacy-policy">privacy policy</a> applies to that service.</p>
+  <p>Remote access uses Tailscale, built into the iPhone and iPad app (the Mac app works on your home network). When you turn it on and sign in, your device connects to Tailscale's coordination servers to reach your KVM. Traffic is end-to-end encrypted. Tailscale's own <a href="https://tailscale.com/privacy-policy">privacy policy</a> applies to that service.</p>
+
+  <h2>AI Assistant (optional)</h2>
+  <p>The AI features (writing and editing NanoKVM scripts and apps, checking an app's code, and "Ask the AI", which looks at the computer's screen and acts on it through your KVM) use an AI provider that you choose, with your own API key. They stay off until you add a provider.</p>
+  <p>Providers available in the app: Anthropic (Claude), OpenAI (ChatGPT), Google (Gemini), xAI (Grok), DeepSeek, Mistral AI, Alibaba Cloud (Qwen), Moonshot AI (Kimi), Perplexity, Groq, OpenRouter, any OpenAI compatible server you enter yourself, and local models (Ollama, LM Studio).</p>
+  <ul>
+    <li><strong>What is sent:</strong> screenshots of the controlled computer's screen when you ask the AI to look at it or act on it, the text you type in the AI fields, and the code of the NanoKVM scripts and apps you have written, edited or checked.</li>
+    <li><strong>Where it goes:</strong> directly from your iPhone, iPad or Mac to the provider you chose, never through the developer. Before the first request to a provider, the app shows what will be sent and asks for your permission. That provider's own privacy policy applies to the data it receives.</li>
+    <li><strong>Local models:</strong> with a model running on your own network (Ollama, LM Studio), nothing leaves your network and no permission is asked.</li>
+    <li><strong>Your API keys:</strong> stored in your Keychain and synced to your other devices by iCloud Keychain, end-to-end encrypted by Apple. They are never written to the app log. Your provider and model choices sync between your devices through your iCloud account.</li>
+    <li><strong>Your Mac password:</strong> never sent to the AI. When the AI asks to unlock the Mac, the app asks for Face ID and types the password itself through the KVM.</li>
+    <li><strong>On your device:</strong> copies of your scripts and apps, saved code reports and a count of AI requests and tokens are kept in the app on the device.</li>
+  </ul>
+
+  <h2>NanoKVM tools</h2>
+  <p>Scripts, apps and settings that you send to your NanoKVM go directly to the device. The list of available apps, their source code and the NanoKVM app guide are downloaded from GitHub (public repositories); GitHub's own <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a> applies to those requests. The AI features built into the NanoKVM itself (MCP, Memory Fabric, Screen Timelapse) run on your NanoKVM, with the settings you choose there.</p>
 
   <h2>Purchases</h2>
   <p>The free trial and KVM Pro are handled by Apple through the App Store. The developer receives no payment details.</p>
