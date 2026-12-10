@@ -2,24 +2,89 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>KVM</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KVM Remote: remote desktop for iPhone, iPad and Mac with VNC and KVM over IP</title>
+<meta name="description" content="Control a Mac or PC from iPhone, iPad or Mac: VNC and Mac Screen Sharing, KVM over IP devices such as NanoKVM and PiKVM, or the KVM app for Mac. Free on your home network.">
+<link rel="canonical" href="https://emmgr23.github.io/kvm/">
+<link rel="alternate" hreflang="en" href="https://emmgr23.github.io/kvm/">
+<link rel="alternate" hreflang="fr" href="https://emmgr23.github.io/kvm/fr/">
+<link rel="alternate" hreflang="x-default" href="https://emmgr23.github.io/kvm/">
+<meta name="apple-itunes-app" content="app-id=6825457720">
+<meta name="theme-color" content="#fbfbfc" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b0c0f" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="KVM Remote: remote desktop for iPhone, iPad and Mac with VNC and KVM over IP">
+<meta property="og:description" content="Control a Mac or PC from iPhone, iPad or Mac: VNC and Mac Screen Sharing, KVM over IP devices such as NanoKVM and PiKVM, or the KVM app for Mac. Free on your home network.">
+<meta property="og:url" content="https://emmgr23.github.io/kvm/">
+<meta property="og:image" content="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5e/95/bf/5e95bf33-4dc1-0e0c-4faa-18def3c37140/iPad_1_paysage.png/1200x900bb.jpg">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/c7/cd/b8c7cdbf-7ade-b283-0530-3d9c3d0498b9/KVM-0-0-1x_U007epad-0-1-sRGB-85-220.png/256x256bb.png">
+<link rel="apple-touch-icon" href="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/c7/cd/b8c7cdbf-7ade-b283-0530-3d9c3d0498b9/KVM-0-0-1x_U007epad-0-1-sRGB-85-220.png/256x256bb.png">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "MobileApplication", "name": "KVM Remote", "operatingSystem": "iOS, iPadOS, macOS", "applicationCategory": "UtilitiesApplication", "description": "Control a Mac or PC from iPhone, iPad or Mac: VNC and Mac Screen Sharing, KVM over IP devices such as NanoKVM and PiKVM, or the KVM app for Mac. Free on your home network.", "url": "https://emmgr23.github.io/kvm/", "installUrl": "https://apps.apple.com/app/id6825457720", "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/c7/cd/b8c7cdbf-7ade-b283-0530-3d9c3d0498b9/KVM-0-0-1x_U007epad-0-1-sRGB-85-220.png/256x256bb.png", "screenshot": ["https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/d0/96/94d096ff-6ac2-625e-968c-db08755e5ecd/iPhone_1_zoom.png/600x1304bb.jpg", "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7f/a0/04/7fa004ba-d38a-e64e-32e1-3e3dfff1f1c2/iPhone_2_paysage.png/1304x600bb.jpg", "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/58/7b/09/587b094b-6a56-86f3-26b8-71d2db27f3c1/iPhone_3_editeur.png/600x1304bb.jpg"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@type": "Person", "name": "Emmanuel Grand"}, "inLanguage": "en"}, {"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "en", "mainEntity": [{"@type": "Question", "name": "Can I control my Mac from my iPhone?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Turn on Screen Sharing on the Mac, or install the KVM app for Mac, then add the Mac in KVM Remote on your iPhone or iPad."}}, {"@type": "Question", "name": "Do I need a KVM device?", "acceptedAnswer": {"@type": "Answer", "text": "No. A KVM over IP device is one of three ways to connect. VNC and the KVM app for Mac need no device."}}, {"@type": "Question", "name": "Does it work with a Windows or Linux PC?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, through a VNC server that uses a password, or through a KVM over IP device plugged into the PC."}}, {"@type": "Question", "name": "Does it work away from home?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, with KVM Pro. Tailscale is built into the app, so it works over 5G with no other app to install."}}, {"@type": "Question", "name": "Is there a subscription?", "acceptedAnswer": {"@type": "Answer", "text": "No. Everything is free on your home network, and KVM Pro is a one-time purchase."}}, {"@type": "Question", "name": "Which KVM devices are supported?", "acceptedAnswer": {"@type": "Answer", "text": "NanoKVM, tested on the NanoKVM-Go+. The app is also built for PiKVM, TinyPilot and BliKVM."}}]}]</script>
 <style>
-  :root { --bg:#fbfbfc; --fg:#17181c; --dim:#5d6270; --accent:#4f66e3; }
-  @media (prefers-color-scheme: dark) { :root { --bg:#0e0f12; --fg:#ececf0; --dim:#9a9fad; --accent:#8b9cff; } }
-  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif; }
-  main { max-width:680px; margin:0 auto; padding:56px 16px; }
-  h1 { font-size:32px; letter-spacing:-0.02em; margin:0 0 6px; }
-  p { color:var(--dim); margin:0 0 24px; }
-  a { color:var(--accent); display:block; margin:8px 0; }
+:root{--bg:#fbfbfc;--panel:#ffffff;--fg:#121317;--dim:#5b606c;--line:rgba(18,19,23,.08);--accent:#3f5bd8;--chip:#f1f2f5}
+@media (prefers-color-scheme:dark){:root{--bg:#0b0c0f;--panel:#121318;--fg:#ececf1;--dim:#9a9fac;--line:rgba(255,255,255,.08);--accent:#8b9cff;--chip:#1a1b21}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 -apple-system,BlinkMacSystemFont,"SF Pro Text","Inter","Helvetica Neue",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:12px;height:60px}
+.bar img{width:30px;height:30px;border-radius:7px}
+.bar b{font-weight:600;letter-spacing:-.01em}
+.bar .sp{flex:1}
+.bar nav a{color:var(--dim);font-size:14px;margin-left:18px}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--fg);color:var(--bg);padding:12px 20px;border-radius:12px;font-weight:600;font-size:15px}
+.btn:hover{text-decoration:none;opacity:.9}
+.btn svg{width:18px;height:18px;fill:currentColor}
+.hero{padding:88px 0 40px;text-align:center}
+.hero img.icon{width:96px;height:96px;border-radius:22px;box-shadow:0 10px 30px rgba(0,0,0,.18)}
+h1{font-size:clamp(34px,5.4vw,56px);line-height:1.06;letter-spacing:-.035em;margin:28px auto 18px;max-width:760px;font-weight:700}
+.lead{font-size:19px;color:var(--dim);max-width:680px;margin:0 auto 32px}
+.note{font-size:14px;color:var(--dim);margin-top:14px}
+.shots{display:flex;gap:18px;justify-content:center;align-items:flex-end;padding:40px 0 24px;overflow-x:auto}
+.shots img{border-radius:22px;border:1px solid var(--line);box-shadow:0 20px 50px rgba(0,0,0,.14);height:auto}
+.p{width:210px}.l{width:430px}
+section{padding:72px 0;border-top:1px solid var(--line)}
+h2{font-size:30px;letter-spacing:-.025em;margin:0 0 28px;font-weight:650}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}
+.card h3{font-size:16px;margin:0 0 6px;letter-spacing:-.01em}
+.card p{margin:0;color:var(--dim);font-size:15px}
+ul.plain{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+ul.plain li{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 18px;color:var(--dim)}
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font-weight:600;list-style:none}summary::-webkit-details-marker{display:none}
+summary:after{content:"+";float:right;color:var(--dim);font-weight:400}details[open] summary:after{content:"\2212"}
+details p{color:var(--dim);margin:10px 0 0}
+.end{text-align:center}
+footer{border-top:1px solid var(--line);padding:32px 0 48px;color:var(--dim);font-size:14px}
+footer a{color:var(--dim);margin-right:20px}
+@media (max-width:640px){.shots{justify-content:flex-start;padding-left:4px;padding-right:4px}.hero{padding:56px 0 24px}.p{width:150px}.l{width:300px}.bar nav a.hide{display:none}}
 </style>
 </head>
 <body>
+<header><div class="wrap bar"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/c7/cd/b8c7cdbf-7ade-b283-0530-3d9c3d0498b9/KVM-0-0-1x_U007epad-0-1-sRGB-85-220.png/256x256bb.png" alt="" width="30" height="30"><b>KVM Remote</b><span class="sp"></span><nav><a class="hide" href="https://emmgr23.github.io/kvm/support/">Support</a><a href="https://emmgr23.github.io/kvm/fr/" hreflang="fr">Français</a></nav></div></header>
 <main>
-  <h1>KVM</h1>
-  <p>Control a computer through a KVM device, from iPhone, iPad and Mac.</p>
-  <a href="support/">Support</a>
-  <a href="privacy/">Privacy Policy</a>
+<div class="wrap hero">
+<img class="icon" src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b8/c7/cd/b8c7cdbf-7ade-b283-0530-3d9c3d0498b9/KVM-0-0-1x_U007epad-0-1-sRGB-85-220.png/256x256bb.png" alt="KVM Remote" width="96" height="96">
+<h1>Remote desktop for iPhone, iPad and Mac</h1>
+<p class="lead">KVM Remote controls a computer from your iPhone, iPad or Mac, in three ways: VNC (Mac Screen Sharing, or a VNC server on Windows and Linux), a KVM over IP device plugged into the computer (such as a NanoKVM), or the KVM app for Mac.</p>
+<a class="btn" href="https://apps.apple.com/app/id6825457720"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.18-1.73-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.86-.76-1.47.02-2.83.86-3.59 2.17-1.53 2.65-.39 6.57 1.1 8.72.73 1.05 1.6 2.23 2.73 2.19 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.4 1.2-2.46-.03-.01-2.29-.88-2.3-3.47zM14.2 6.15c.6-.73 1.01-1.75.9-2.76-.87.04-1.92.58-2.54 1.31-.56.64-1.05 1.67-.92 2.66.97.07 1.96-.49 2.56-1.21z"/></svg>Download on the App Store</a>
+<p class="note">Free on your home network. KVM Pro, a one-time purchase, adds remote access.</p>
+<div class="shots">
+<img class="p" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/d0/96/94d096ff-6ac2-625e-968c-db08755e5ecd/iPhone_1_zoom.png/600x1304bb.jpg" alt="Mac screen controlled from an iPhone, with the control panel open" width="600" height="1304" loading="eager">
+<img class="l" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7f/a0/04/7fa004ba-d38a-e64e-32e1-3e3dfff1f1c2/iPhone_2_paysage.png/1304x600bb.jpg" alt="Mac in full screen on an iPhone in landscape" width="1304" height="600" loading="lazy">
+<img class="p" src="https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/58/7b/09/587b094b-6a56-86f3-26b8-71d2db27f3c1/iPhone_3_editeur.png/600x1304bb.jpg" alt="Placing actions in the control panel" width="600" height="1304" loading="lazy">
+</div>
+</div>
+<section><div class="wrap"><h2>Three ways to connect</h2><div class="grid"><div class="card"><h3>VNC and Screen Sharing</h3><p>Turn on Screen Sharing on your Mac and sign in with your Mac account name and password, or use the password of a VNC server on Windows or Linux. No device needed.</p></div><div class="card"><h3>KVM over IP device</h3><p>It acts as the computer’s real screen, keyboard and mouse. You use the computer even when it is asleep, locked or starting up, with nothing to install on it.</p></div><div class="card"><h3>KVM app for Mac</h3><p>Install it on your Mac and add it as “Mac app” on your iPhone or iPad. Same iCloud account, nothing to pair.</p></div><div class="card"><h3>All your computers</h3><p>One list for every computer: switch from one to another in one tap.</p></div></div></div></section><section><div class="wrap"><h2>Control</h2><div class="grid"><div class="card"><h3>Touch and gestures</h3><p>Touch the picture to move the mouse and click; three fingers scroll, four switch desktops.</p></div><div class="card"><h3>Control panel</h3><p>Optional joystick and scroll strip, with haptic feedback, and as many keys as you want under your thumb.</p></div><div class="card"><h3>Keyboard and shortcuts</h3><p>F1 to F12, 7 keyboard layouts, shortcuts for macOS, Windows and Linux, and your own shortcuts and sequences.</p></div><div class="card"><h3>Clipboard</h3><p>Copy and paste between iPhone and Mac, both ways with the KVM app for Mac.</p></div></div></div></section><section><div class="wrap"><h2>Your Mac</h2><div class="grid"><div class="card"><h3>Wake</h3><p>Wakes a sleeping Mac as soon as you connect.</p></div><div class="card"><h3>Unlock with Face ID</h3><p>After Face ID, the app types your Mac’s login password on its lock screen. The password stays in your device’s Keychain and is never synced.</p></div><div class="card"><h3>Several screens</h3><p>Show one screen of the Mac, or all of them at once on iPad and iPhone Duo.</p></div><div class="card"><h3>Mac tools</h3><p>Open and quit apps, a terminal over SSH, your saved commands and the Mac’s Shortcuts.</p></div></div></div></section><section><div class="wrap"><h2>Anywhere</h2><div class="grid"><div class="card"><h3>Remote access</h3><p>Tailscale is built into the app: no other app to install, and it works over 5G.</p></div><div class="card"><h3>AI assistant (optional)</h3><p>Use the AI provider you choose with your own API key. It sees the screen and you approve each click and keystroke.</p></div><div class="card"><h3>iPhone Duo</h3><p>Fold it halfway: the Mac’s screen stays on top, a keyboard and trackpad appear on the bottom half.</p></div><div class="card"><h3>iPhone, iPad and Mac</h3><p>One purchase covers iPhone, iPad and Mac with the same Apple Account.</p></div></div></div></section>
+<section><div class="wrap"><h2>Supported devices</h2><ul class="plain"><li>NanoKVM (Sipeed), tested on NanoKVM-Go+, including two-factor authentication</li><li>Also built for PiKVM (including GL.iNet Comet and Geekworm), TinyPilot and BliKVM</li><li>Mac Screen Sharing, and VNC servers that use a password, on Windows and Linux</li></ul></div></section>
+<section><div class="wrap"><h2>Pricing</h2><ul class="plain"><li>On your home network, everything is free with no time limit.</li><li>KVM Pro, one-time purchase, no subscription: remote access through built-in Tailscale, with a KVM device, over VNC or with the Mac app.</li><li>7-day free trial of remote access, once per Apple Account.</li></ul></div></section>
+<section><div class="wrap"><h2>Questions</h2><details><summary>Can I control my Mac from my iPhone?</summary><p>Yes. Turn on Screen Sharing on the Mac, or install the KVM app for Mac, then add the Mac in KVM Remote on your iPhone or iPad.</p></details><details><summary>Do I need a KVM device?</summary><p>No. A KVM over IP device is one of three ways to connect. VNC and the KVM app for Mac need no device.</p></details><details><summary>Does it work with a Windows or Linux PC?</summary><p>Yes, through a VNC server that uses a password, or through a KVM over IP device plugged into the PC.</p></details><details><summary>Does it work away from home?</summary><p>Yes, with KVM Pro. Tailscale is built into the app, so it works over 5G with no other app to install.</p></details><details><summary>Is there a subscription?</summary><p>No. Everything is free on your home network, and KVM Pro is a one-time purchase.</p></details><details><summary>Which KVM devices are supported?</summary><p>NanoKVM, tested on the NanoKVM-Go+. The app is also built for PiKVM, TinyPilot and BliKVM.</p></details></div></section>
+<section class="end"><div class="wrap"><a class="btn" href="https://apps.apple.com/app/id6825457720"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.2 1.8-3.26 1.88-3.31-1.03-1.5-2.62-1.7-3.18-1.73-1.35-.14-2.64.8-3.33.8-.69 0-1.74-.78-2.86-.76-1.47.02-2.83.86-3.59 2.17-1.53 2.65-.39 6.57 1.1 8.72.73 1.05 1.6 2.23 2.73 2.19 1.1-.04 1.51-.71 2.84-.71 1.32 0 1.7.71 2.86.69 1.18-.02 1.93-1.07 2.65-2.13.84-1.22 1.18-2.4 1.2-2.46-.03-.01-2.29-.88-2.3-3.47zM14.2 6.15c.6-.73 1.01-1.75.9-2.76-.87.04-1.92.58-2.54 1.31-.56.64-1.05 1.67-.92 2.66.97.07 1.96-.49 2.56-1.21z"/></svg>Download on the App Store</a></div></section>
 </main>
+<footer><div class="wrap"><a href="https://emmgr23.github.io/kvm/support/">Support</a><a href="https://emmgr23.github.io/kvm/privacy/">Privacy Policy</a><a href="https://emmgr23.github.io/kvm/fr/" hreflang="fr">Français</a></div></footer>
 </body>
 </html>
